@@ -1,227 +1,126 @@
-<h1 align="left">:wave: Hello there! I'm Andrii Aleksandruk</h1>
+<!--
+  GitHub Profile README for @andriy22
+  Drop this into a repo named exactly "andriy22" (github.com/andriy22/andriy22)
+  and it will show on your profile.
 
-<br>
+  >>> THINGS TO CUSTOMIZE (search for "EDIT"):
+  1. The "Currently exploring" line in About me
+  2. LinkedIn URL, Email, and Portfolio link in the Connect row
+  3. Stats theme (default is "tokyonight" — swap for any theme you like)
+-->
 
-FullStack Developer🧊
+<h1 align="center">Hi, I'm Andrii Aleksandruk 👋</h1>
 
-- :office: &nbsp;I'm currently working at **[Honeycomb Software](https://honeycombsoft.com/)**
-- :fire: &nbsp;I develop for all platforms using **[Typescript](https://www.typescriptlang.org/)** / **[C#](https://learn.microsoft.com/en-us/dotnet/core/introduction)**
+<p align="center">
+  <a href="https://github.com/andriy22">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=560&lines=Full-Stack+Software+Engineer;TypeScript+%26+C%23+across+the+stack;Backend+%7C+Frontend+%7C+Cloud" alt="Typing SVG" />
+  </a>
+</p>
 
-<h2 align="left" id="stack">🔥 Tech stack</h2>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=andriy22&label=Profile%20views&color=2F81F7&style=flat" alt="Profile views" />
+</p>
 
-> General
+---
 
-<table width='100%'>
-  <tr>
-    <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Logo_C_sharp.svg" width="36" height="36" alt="javascript" />
-      </a>
-      <br>C#
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/javascript/javascript-original.svg" width="36" height="36" alt="javascript" />
-      </a>
-      <br>javascript
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/typescript/typescript-original.svg" width="36" height="36" alt="typescript" />
-      </a>
-      <br>typescript
-    </td>
-        <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" width="36" height="36" alt="Html5" />
-      </a>
-      <br>Html5
-    </td>
-         <td align="center" width="110" height="90"> 
-      <a href="#stack" >
-        <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg" width="36" height="36" alt="css3" />
-      </a>
-      <br>Css3
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/git/git-original.svg" width="36" height="36" alt="git" />
-      </a>
-      <br>git
-    </td>
-    <td align="center" width="110" height="90"> 
-      <a href="#stack">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/yarn/yarn-original.svg" width="36" height="36" alt="yarn" />
-      </a>
-      <br>yarn
-    </td>
-    <td align="center" width="110" height="90"> 
-      <a href="#stack">
-        <img src="https://brandeps.com/icon-download/N/Npm-icon-vector-05.svg" width="36" height="36" alt="npm" />
-      </a>
-      <br>npm
-    </td>
-     <td align="center" width="110" height="90"> 
-      <a href="#stack" >
-        <img src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" width="36" height="36" alt="github" />
-      </a>
-      <br>github
-    </td>
-    <td align="center" width="110" height="90"> 
-      <a href="#stack" >
-        <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" width="36" height="36" alt="docker" />
-      </a>
-      <br>docker
-    </td>
-  </tr> 
-</table>
+### 🧑‍💻 About me
 
-> Backend
+- 🏢 Full-stack engineer at **[Honeycomb Software](https://honeycombsoft.com/)**
+- 🛠️ I ship for every platform with **TypeScript** and **C#**
+- 🌱 Currently going deeper into <!-- EDIT: your real focus, e.g. LLM infrastructure & agentic developer tooling --> **LLM infrastructure & agentic developer tooling**
+---
 
-<table width='100%'>
-  <tr>
-    <td align="center" width="110" height="90"> 
-      <a href="#stack" >
-        <img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/.NET_Core_Logo.svg" width="36" height="36" alt="NetCore" />
-      </a>
-      <br>.NET Core
-    </td>
-    <td align="center" width="110" height="90"> 
-      <a href="#stack" >
-        <img src="https://brandeps.com/icon-download/N/Nestjs-icon-vector-01.svg" width="36" height="36" alt="Nestjs" />
-      </a>
-      <br>Nest JS
-    </td>
-    <td align="center" width="110" height="90"> 
-      <a href="#stack" >
-        <img src="https://brandeps.com/icon-download/N/Nodejs-icon-vector-02.svg" width="36" height="36" alt="Node JS" />
-      </a>
-      <br>Node JS
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#stack" >
-        <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="36" height="36" alt="MSSQL" />
-      </a>
-      <br>MSSQL
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#stack" >
-        <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" width="36" height="36" alt="Postgresql" />
-      </a>
-      <br>Postgres
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#stack" >
-        <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original.svg" width="36" height="36" alt="Mongo DB" />
-      </a>
-      <br>MongoDB
-    </td>
-     <td align="center" width="110" height="90"> 
-      <a href="#stack" >
-        <img src="https://brandeps.com/logo-download/F/Firebase-logo-vector-02.svg" width="36" height="36" alt="Firebase" />
-      </a>
-      <br>Firebase
-    </td>
-  </tr> 
-</table>
+### 🔗 Connect with me
 
-> Frontend
+<p align="center">
+  <a href="https://github.com/andriy22">
+    <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <!-- EDIT: replace # with your LinkedIn profile URL -->
+  <a href="#">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <!-- EDIT: replace with your email address -->
+  <a href="mailto:you@example.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://discord.com/users/530130197274558465">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+</p>
 
-<table width='100%'>
-  <tr>
-   <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://brandlogos.net/wp-content/uploads/2020/09/react-logo.png" width="36" height="36" alt="React" />
-      </a>
-      <br>React JS
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Angular_full_color_logo.svg" width="36" height="36" alt="Angular" />
-      </a>
-      <br>Angular
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://cdn.worldvectorlogo.com/logos/rxjs-1.svg" width="36" height="36" alt="RxJs" />
-      </a>
-      <br>RxJs
-    </td>
- <td align="center" width="110" height="90">
-      <a href="#stack" >
-        <img src="https://cdn.worldvectorlogo.com/logos/redux.svg" width="36" height="36" alt="Redux" />
-      </a>
-      <br>Redux
-    </td>
-     <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://media.zeemly.com/zeemly/product/material-ui.png" width="36" height="36" alt="Material UI" />
-      </a>
-      <br>Material UI
-    </td>
-   <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://cdn.worldvectorlogo.com/logos/bootstrap-4.svg" width="36" height="36" alt="Bootstrap" />
-      </a>
-      <br>Bootstrap
-    </td>
-  </tr> 
-    <td align="center" width="110" height="90"> 
-      <a href="#stack" >
-        <img src="https://brandeps.com/icon-download/W/Webpack-icon-vector-02.svg" width="36" height="36" alt="Webpack" />
-      </a>
-      <br>Webpack
-    </td>
-    <td align="center" width="110" height="90"> 
-      <a href="#stack" >
-        <img src="https://vitejs.dev/logo.svg" width="36" height="36" alt="Vite" />
-      </a>
-      <br>Vite
-    </td> 
-    <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://brandeps.com/icon-download/S/Sass-icon-vector-04.svg" width="36" height="36" alt="Sass" />
-      </a>
-      <br>Sass
-    </td>
-   <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-plain.svg" width="36" height="36" alt="Tailwind" />
-      </a>
-      <br>Tailwind
-    </td>
-  </tr> 
-</table>
+---
 
-> Code quality
+### 🧰 Tech Stack
 
-<table width='100%'>
-  <tr>
-     <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://brandeps.com/icon-download/E/Eslint-icon-vector-02.svg" width="36" height="36" alt="eslint" />
-      </a>
-      <br>eslint
-    </td>
-    <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://brandeps.com/icon-download/P/Prettier-icon-vector-02.svg" width="36" height="36" alt="prettier" />
-      </a>
-      <br>prettier
-    </td>
-        <td align="center" width="110" height="90">
-      <a href="#stack">
-        <img src="https://brandeps.com/logo-download/S/Stylelint-logo-vector-01.svg" width="36" height="36" alt="Prettier" />
-      </a>
-      <br>stylelint
-    </td>
-  </tr> 
-</table>
+**Languages**
 
+<p align="center">
+  <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
 
-## ☄️ Contact
-- :robot: &nbsp;**[Discord](https://discord.com/users/530130197274558465)**
-- :comet: &nbsp;**[Github](https://github.com/andriy22)**
-<br>
+**Backend &amp; Runtime**
 
-![Github Stats](https://github-readme-stats.vercel.app/api/top-langs?username=andriy22&theme=calm_pink&layout=compact)
+<p align="center">
+  <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+</p>
+
+**Databases**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="MSSQL" />
+  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase" alt="Firebase" />
+</p>
+
+**Frontend**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white" alt="RxJS" />
+  <img src="https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
+  <img src="https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white" alt="Material UI" />
+  <img src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white" alt="Sass" />
+  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+</p>
+
+**Build &amp; Tooling**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black" alt="Webpack" />
+  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/npm-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
+  <img src="https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white" alt="Yarn" />
+</p>
+
+**Code Quality**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ESLint-4B32C3.svg?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
+  <img src="https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black" alt="Prettier" />
+  <img src="https://img.shields.io/badge/stylelint-%23263238.svg?style=for-the-badge&logo=stylelint&logoColor=white" alt="Stylelint" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=andriy22&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="Andrii's GitHub stats" />
+  <img height="165" src="https://github-readme-streak-stats.demolab.com?user=andriy22&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=andriy22&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Top languages" />
+</p>
